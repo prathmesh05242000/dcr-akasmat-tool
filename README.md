@@ -18,7 +18,9 @@ Unicode Marathi (Nirmala UI font), and adds it to a month-wise Word file
 
 1. Open the tool's link and log in. You stay logged in until you close the browser
    or press **Logout**.
-2. Step 2: choose the day's DCR file (or several days at once).
+2. Choose the day's DCR file (or several days at once) — or a whole month at once:
+   **Choose a whole folder**, drop a folder, or choose a **.zip**. Only files named
+   `DCR…docx` are used; PDFs, other reports and `~$` temp files are skipped.
 3. Press **Add to monthly file**, then **Download Word file**.
 
 The tool keeps a copy of the month in the same browser, so the next day you only add
